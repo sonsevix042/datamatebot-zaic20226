@@ -1,0 +1,128 @@
+paths:
+  local_data_root: "data"
+  colab_drive_root: "/content/drive/MyDrive/datamate-bot"
+  # Luôn giải nén và chạy dữ liệu trên SSD cục bộ của Colab để tránh nghẽn I/O Google Drive FUSE
+  colab_work_root: "/content/work"
+  artifacts_dir: "artifacts"
+
+model:
+  name: "Qwen/Qwen3.5-9B"
+  # Ứng viên so sánh:
+  candidates: ["Qwen/Qwen3.5-9B", "Qwen/Qwen3-8B", "Qwen/Qwen2.5-Coder-7B-Instruct"]
+  quantization: "fp8"
+  load_in_4bit: true
+  # Bật Thinking Mode (có trần max_output_tokens_per_turn + auto-resume kiểu Fuho)
+  enable_thinking: true
+  max_seq_length_infer: 32768
+  max_seq_length_train: 8192
+  max_seq_length_train_fallback: 6144
+
+serving:
+  default_backend: "vllm"
+  host: "127.0.0.1"
+  port: 8000
+  profiles:
+    l4_fp8:
+      quantization: "fp8"
+      kv_cache_dtype: "fp8"
+      max_model_len: 32768
+      gpu_memory_utilization: 0.90
+      max_num_seqs: 8
+      workers: 4
+      kernel_mem_mb: 6144
+      duckdb_mem_gb: 4
+      compact_trigger_tokens: 24000
+    a100_bf16:
+      quantization: null
+      kv_cache_dtype: "auto"
+      max_model_len: 65536
+      gpu_memory_utilization: 0.90
+      max_num_seqs: 16
+      workers: 8
+      kernel_mem_mb: 10240
+      duckdb_mem_gb: 6
+      compact_trigger_tokens: 48000
+
+harness:
+  max_turns: 16
+  max_output_tokens_per_turn: 6144
+  max_continues: 3
+  kernel_timeout_sec: 90
+  hard_stop_sec: 240
+  max_output_chars: 20000
+  tool_output_token_limit: 2500
+  align_readings: 5
+  align_early_stop: 3
+  smoke_max_votes: 4
+  val_max_votes: 6
+  public_max_votes: 6
+  vote_lead_margin: 2
+  vote_min_count: 2
+  lone_max_attempts: 2
+  sampling:
+    temperature: 0.6
+    top_p: 0.95
+    top_k: 20
+
+vllm:
+  enable_prefix_caching: true
+  gpu_memory_utilization: 0.90
+  max_model_len: 12288
+  max_num_seqs: 16
+  group_by_business: true
+  quantization: "fp8"
+  enable_lora: true
+
+agent:
+  max_repair: 2
+  exec_timeout_sec: 30
+  max_memory_mb: 2048
+  max_new_tokens: 3072
+  repair_max_new_tokens: 1536
+  max_schema_chars: 7000
+
+sft:
+  lora_r: 16
+  lora_alpha: 16
+  learning_rate: 1.5e-4
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  num_train_epochs: 2
+  save_steps: 50
+  save_total_limit: 3
+  train_on_responses_only: true
+  use_gradient_checkpointing: "unsloth"
+  bf16: true
+  smoke_samples: 200
+  rft_k: 4
+  rft_temperature: 0.6
+  rft_max_per_question: 2
+
+voting:
+  benchmark_n_samples: 5
+  chatbot_default_n: 1
+  chatbot_thorough_n: 3
+  temperature: 0.6
+  min_agreement: 3
+  adaptive_escalate_on_repair: true
+
+chatbot:
+  default_provider: "mock"
+  ollama_base_url: "http://localhost:11434"
+  # 2 model riêng trên Ollama để tránh Catastrophic Forgetting ở Tầng 2
+  ollama_coder_model: "datamate-analyst-q4"
+  ollama_chat_model: "qwen3:8b"
+  vllm_api_base: ""
+  vllm_lora_name: "analyst_lora"
+  api_base_url: ""
+  api_model: ""
+  max_history_turns: 6
+
+budget_colab_pro:
+  total_units: 450
+  l4_cu_per_hour: 5.0
+  week1_local: 0
+  week2_baseline_l4: 45
+  week3_rft_and_sft: 180
+  week4_chatbot_and_demo: 75
+  reserve: 150
