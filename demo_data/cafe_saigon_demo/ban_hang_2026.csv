@@ -1,0 +1,361 @@
+﻿Mã đơn,Ngày,Sản phẩm,Nhóm hàng,Số lượng,Đơn giá,Giảm giá,Thành tiền,Hình thức TT,Kênh,Trạng thái,Khách hàng
+CF0001,2026-01-31,Cà phê đen (M),Cà phê,1,29000,0,29000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0002,2026-03-03,Cà phê sữa (M),Cà phê,1,35000,0,35 000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0003,2026-02-23,Trà đào cam sả (M),Trà,3,45k,0,135 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0004,23 thg 1 2026,Trà sữa ô long (L),Trà sữa,3,55k,0,165 000,Tiền mặt,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0005,04/04/2026,Trà đào cam sả (M),Trà,4,45000,0,180000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0006,12/04/2026,Trà sữa ô long (L),Trà sữa,3,55.000đ,5.000đ,160k,Chuyển khoản,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0007,30/06/2026,Trà sữa ô long (L),Trà sữa,1,55k,10000,45000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên B
+CF0008,2026-07-02,Trà sữa ô long (L),Trà sữa,3,55000,10000,155000,Ví điện tử,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0009,21 thg 2 2026,Cà phê đen (M),Cà phê,3,29000,0,87 000,Tiền mặt,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0010,2026-08-24,Cà phê sữa (L),Cà phê,3,42k,5 000,121 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0011,2026-04-28,Cà phê sữa (M),Cà phê,4,35000,10k,130 000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên B
+CF0012,20 thg 8 2026,Trà đào cam sả (M),Trà,3,45k,0,135k,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0013,2026-01-01,Trà đào cam sả (M),Trà,1,45k,10 000,35 000,Tiền mặt,Tại quán,Trả hàng,Khách lẻ
+CF0014,2026-02-09,Cà phê sữa (M),Cà phê,3,35.000đ,10000,95.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0015,2026-06-03,Bánh mì pate,Đồ ăn,3,25 000,0,75000,Ví điện tử,Tại quán,Hoàn thành,Khách lẻ
+CF0016,10/04/2026,Cà phê sữa (L),Cà phê,2,42 000,5 000,79k,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0017,07/01/2026,Trà sữa ô long (L),Trà sữa,4,55000,0,220000,Chuyển khoản,Mang về,Đã hủy,Khách thành viên A
+CF0018,2026-05-27,Trà sữa ô long (L),Trà sữa,2,55 000,0,110000,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0019,03/06/2026,Cà phê sữa (L),Cà phê,1,42k,10000,32.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0020,04/05/2026,Bánh mì pate,Đồ ăn,1,25.000đ,0,25.000đ,Ví điện tử,Tại quán,Đã hủy,Khách doanh nghiệp X
+CF0021,10/04/2026,Cà phê đen (M),Cà phê,4,29 000,10.000đ,106 000,Tiền mặt,Mang về,Hoàn thành,Khách thành viên A
+CF0022,29 thg 4 2026,Trà đào cam sả (M),Trà,4,45000,0,180k,Tiền mặt,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0023,15/05/2026,Trà sữa ô long (L),Trà sữa,3,55000,0,165 000,Tiền mặt,Tại quán,Trả hàng,Khách lẻ
+CF0024,2026-04-15,Trà sữa ô long (L),Trà sữa,2,55.000đ,0,110k,Tiền mặt,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0025,2026-06-08,Bánh mì pate,Đồ ăn,3,25 000,10 000,65.000đ,Ví điện tử,App giao hàng,Trả hàng,Khách lẻ
+CF0026,26 thg 1 2026,Cà phê đen (M),Cà phê,1,29.000đ,5k,24 000,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0027,12/03/2026,Trà sữa ô long (L),Trà sữa,1,55k,0,55000,Tiền mặt,Mang về,Hoàn thành,Khách thành viên A
+CF0028,10 thg 8 2026,Cà phê đen (M),Cà phê,4,29k,0,116k,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0029,25/06/2026,Trà sữa ô long (L),Trà sữa,3,55000,0,165 000,Chuyển khoản,App giao hàng,Trả hàng,Khách doanh nghiệp X
+CF0030,2026-06-05,Cà phê sữa (L),Cà phê,4,42 000,5000,163 000,Tiền mặt,App giao hàng,Đã hủy,Khách thành viên A
+CF0031,29 thg 7 2026,Cà phê đen (M),Cà phê,1,29k,5 000,24000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên A
+CF0032,2026-03-23,Trà sữa ô long (L),Trà sữa,1,55k,10.000đ,45k,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0033,31/01/2026,Cà phê sữa (M),Cà phê,2,35000,10.000đ,60 000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên A
+CF0034,17/04/2026,Trà đào cam sả (M),Trà,4,45.000đ,0,180k,Chuyển khoản,App giao hàng,Trả hàng,Khách lẻ
+CF0035,19/06/2026,Bánh mì pate,Đồ ăn,4,25 000,0,100000,Tiền mặt,Tại quán,Trả hàng,Khách lẻ
+CF0036,2026-04-17,Cà phê đen (M),Cà phê,3,29k,0,87 000,Ví điện tử,Tại quán,Đã hủy,Khách lẻ
+CF0037,29 thg 3 2026,Bánh mì pate,Đồ ăn,3,25k,0,75.000đ,Tiền mặt,App giao hàng,Đã hủy,Khách lẻ
+CF0038,23 thg 6 2026,Trà sữa ô long (L),Trà sữa,2,55 000,5.000đ,105 000,Chuyển khoản,Tại quán,Đã hủy,Khách doanh nghiệp X
+CF0039,2 thg 4 2026,Trà đào cam sả (M),Trà,4,45.000đ,10.000đ,170000,Chuyển khoản,App giao hàng,Trả hàng,Khách doanh nghiệp X
+CF0040,09/02/2026,Trà đào cam sả (M),Trà,1,45.000đ,0,45k,Ví điện tử,App giao hàng,Trả hàng,Khách thành viên B
+CF0041,2026-03-18,Cà phê đen (M),Cà phê,3,29.000đ,0,87 000,Ví điện tử,Tại quán,Đã hủy,Khách lẻ
+CF0042,2026-05-27,Cà phê sữa (M),Cà phê,4,35k,5k,135.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0043,2026-07-07,Trà đào cam sả (M),Trà,3,45.000đ,10.000đ,125 000,Chuyển khoản,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0044,2026-03-17,Trà sữa ô long (L),Trà sữa,3,55000,0,165000,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0045,02/04/2026,Trà sữa ô long (L),Trà sữa,2,55.000đ,10k,100k,Tiền mặt,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0046,2026-05-12,Bánh mì pate,Đồ ăn,1,25.000đ,0,25.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0047,2 thg 2 2026,Cà phê sữa (M),Cà phê,3,35 000,5k,100 000,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0048,2026-05-02,Trà đào cam sả (M),Trà,1,45 000,10k,35k,Tiền mặt,Mang về,Hoàn thành,Khách thành viên B
+CF0049,19 thg 7 2026,Cà phê sữa (M),Cà phê,4,35000,0,140 000,Ví điện tử,Tại quán,Hoàn thành,Khách lẻ
+CF0050,24/03/2026,Bánh mì pate,Đồ ăn,4,25 000,5 000,95000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0051,2026-08-01,Trà sữa ô long (L),Trà sữa,4,55.000đ,0,220000,Chuyển khoản,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0052,2026-03-10,Cà phê đen (M),Cà phê,1,29 000,0,29.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0053,26 thg 3 2026,Cà phê sữa (L),Cà phê,1,42k,0,42 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0054,2026-06-22,Trà đào cam sả (M),Trà,3,45.000đ,0,135000,Chuyển khoản,App giao hàng,Đã hủy,Khách doanh nghiệp X
+CF0055,1 thg 4 2026,Bánh mì pate,Đồ ăn,3,25 000,0,75.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách lẻ
+CF0056,27/03/2026,Trà sữa ô long (L),Trà sữa,4,55.000đ,5k,215 000,Chuyển khoản,Mang về,Trả hàng,Khách lẻ
+CF0057,25/03/2026,Cà phê sữa (M),Cà phê,2,35.000đ,5k,65k,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên A
+CF0058,2026-02-09,Cà phê đen (M),Cà phê,2,29 000,5k,53000,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0059,02/07/2026,Trà sữa ô long (L),Trà sữa,2,55.000đ,0,110000,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0060,18 thg 6 2026,Bánh mì pate,Đồ ăn,3,25000,0,75 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0061,3 thg 8 2026,Cà phê đen (M),Cà phê,1,29000,5.000đ,24 000,Tiền mặt,Mang về,Hoàn thành,Khách thành viên A
+CF0062,12/03/2026,Trà sữa ô long (L),Trà sữa,4,55 000,0,220000,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0063,07/06/2026,Cà phê sữa (M),Cà phê,3,35k,5.000đ,100 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0064,12/08/2026,Trà sữa ô long (L),Trà sữa,4,55.000đ,0,220000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0065,11/05/2026,Trà sữa ô long (L),Trà sữa,2,55 000,10 000,100000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0066,2026-05-17,Trà sữa ô long (L),Trà sữa,2,55.000đ,0,110.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0067,24 thg 7 2026,Bánh mì pate,Đồ ăn,1,25 000,0,25.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0068,28 thg 4 2026,Cà phê sữa (L),Cà phê,2,42000,0,84k,Tiền mặt,App giao hàng,Trả hàng,Khách lẻ
+CF0069,18/03/2026,Cà phê sữa (L),Cà phê,3,42 000,10.000đ,116k,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0070,1 thg 5 2026,Cà phê sữa (M),Cà phê,1,35k,0,35.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên A
+CF0071,09/05/2026,Cà phê sữa (L),Cà phê,1,42.000đ,5000,37.000đ,Chuyển khoản,Tại quán,Đã hủy,Khách lẻ
+CF0072,6 thg 4 2026,Cà phê sữa (L),Cà phê,4,42000,5000,163k,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0073,2026-08-13,Cà phê sữa (L),Cà phê,2,42.000đ,0,84k,Tiền mặt,Mang về,Trả hàng,Khách doanh nghiệp X
+CF0074,2026-02-14,Cà phê sữa (L),Cà phê,4,42 000,0,168 000,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0075,9 thg 7 2026,Cà phê đen (M),Cà phê,4,29000,0,116.000đ,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0076,28/01/2026,Cà phê sữa (L),Cà phê,2,42 000,0,84 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0077,24/06/2026,Cà phê sữa (M),Cà phê,4,35 000,5 000,135k,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0078,21 thg 1 2026,Trà sữa ô long (L),Trà sữa,1,55000,0,55000,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0079,19/05/2026,Cà phê sữa (M),Cà phê,2,35.000đ,0,70 000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0080,2026-01-05,Cà phê sữa (M),Cà phê,1,35.000đ,10 000,25000,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên A
+CF0081,3 thg 3 2026,Cà phê đen (M),Cà phê,4,29k,0,116000,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên A
+CF0082,2026-03-05,Trà sữa ô long (L),Trà sữa,2,55000,5000,105k,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên B
+CF0083,08/05/2026,Cà phê sữa (L),Cà phê,4,42 000,0,168 000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0084,16/07/2026,Trà đào cam sả (M),Trà,1,45 000,0,45.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0085,31 thg 5 2026,Cà phê sữa (M),Cà phê,2,35k,5.000đ,65.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0086,14/01/2026,Cà phê đen (M),Cà phê,2,29k,10.000đ,48k,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0087,19/08/2026,Trà đào cam sả (M),Trà,1,45000,0,45k,Chuyển khoản,App giao hàng,Đã hủy,Khách lẻ
+CF0088,2026-03-16,Cà phê sữa (M),Cà phê,2,35k,0,70000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0089,2026-08-25,Cà phê đen (M),Cà phê,1,29.000đ,10000,19k,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0090,19/05/2026,Cà phê đen (M),Cà phê,2,29k,10000,48000,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0091,2026-05-23,Cà phê sữa (M),Cà phê,4,35.000đ,10 000,130000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0092,2026-03-13,Bánh mì pate,Đồ ăn,2,25.000đ,5.000đ,45000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0093,11/08/2026,Bánh mì pate,Đồ ăn,2,25k,0,50000,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0094,23 thg 1 2026,Bánh mì pate,Đồ ăn,4,25k,5k,95 000,Ví điện tử,Mang về,Đã hủy,Khách doanh nghiệp X
+CF0095,2026-03-02,Cà phê sữa (M),Cà phê,4,35.000đ,0,140 000,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0096,2026-07-11,Trà sữa ô long (L),Trà sữa,1,55k,0,55.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0097,20/06/2026,Trà đào cam sả (M),Trà,2,45.000đ,10k,80 000,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0098,7 thg 2 2026,Trà đào cam sả (M),Trà,3,45k,0,135000,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0099,31 thg 5 2026,Cà phê sữa (M),Cà phê,1,35 000,0,35000,Chuyển khoản,Mang về,Trả hàng,Khách lẻ
+CF0100,16 thg 7 2026,Trà đào cam sả (M),Trà,3,45 000,0,135 000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0101,2026-07-29,Cà phê sữa (L),Cà phê,1,42 000,10000,32.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0102,11/08/2026,Bánh mì pate,Đồ ăn,3,25 000,0,75000,Tiền mặt,Tại quán,Trả hàng,Khách thành viên B
+CF0103,23 thg 2 2026,Trà sữa ô long (L),Trà sữa,3,55000,10.000đ,155.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên A
+CF0104,11 thg 5 2026,Cà phê đen (M),Cà phê,1,29.000đ,10000,19000,Tiền mặt,Mang về,Trả hàng,Khách lẻ
+CF0105,2026-06-12,Trà đào cam sả (M),Trà,1,45 000,10 000,35000,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0106,2026-02-27,Bánh mì pate,Đồ ăn,3,25.000đ,10k,65000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0107,15 thg 5 2026,Trà đào cam sả (M),Trà,4,45 000,10k,170k,Tiền mặt,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0108,2 thg 3 2026,Cà phê sữa (L),Cà phê,2,42.000đ,5 000,79k,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0109,2026-05-20,Cà phê sữa (M),Cà phê,1,35 000,0,35k,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên B
+CF0110,2026-04-17,Cà phê sữa (L),Cà phê,3,42.000đ,0,126000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0111,10 thg 6 2026,Trà đào cam sả (M),Trà,1,45.000đ,0,45k,Tiền mặt,App giao hàng,Trả hàng,Khách thành viên B
+CF0112,23 thg 1 2026,Cà phê đen (M),Cà phê,2,29.000đ,0,58k,Chuyển khoản,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0113,6 thg 1 2026,Bánh mì pate,Đồ ăn,4,25000,5 000,95k,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0114,2026-01-13,Trà đào cam sả (M),Trà,2,45.000đ,5000,85k,Tiền mặt,Mang về,Đã hủy,Khách doanh nghiệp X
+CF0115,31 thg 3 2026,Cà phê sữa (L),Cà phê,1,42k,0,42.000đ,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0116,4 thg 4 2026,Cà phê sữa (M),Cà phê,4,35 000,0,140.000đ,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0117,2026-07-09,Trà sữa ô long (L),Trà sữa,2,55 000,10000,100 000,Chuyển khoản,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0118,16/04/2026,Bánh mì pate,Đồ ăn,3,25 000,0,75 000,Ví điện tử,App giao hàng,Đã hủy,Khách thành viên B
+CF0119,2026-03-09,Cà phê đen (M),Cà phê,1,29 000,10 000,19k,Tiền mặt,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0120,2026-06-19,Cà phê đen (M),Cà phê,4,29k,5 000,111000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0121,13/07/2026,Bánh mì pate,Đồ ăn,4,25 000,10000,90 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0122,2026-07-22,Cà phê đen (M),Cà phê,4,29k,0,116 000,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0123,19 thg 5 2026,Trà sữa ô long (L),Trà sữa,1,55 000,0,55 000,Chuyển khoản,Mang về,Trả hàng,Khách thành viên A
+CF0124,2026-01-01,Cà phê sữa (L),Cà phê,2,42 000,0,84000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0125,27/01/2026,Bánh mì pate,Đồ ăn,1,25k,0,25k,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0126,23 thg 7 2026,Cà phê sữa (M),Cà phê,4,35000,0,140 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0127,23 thg 5 2026,Bánh mì pate,Đồ ăn,4,25.000đ,0,100000,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0128,2026-07-03,Cà phê sữa (M),Cà phê,1,35.000đ,5k,30 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0129,2026-07-19,Cà phê sữa (M),Cà phê,2,35.000đ,5.000đ,65 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0130,10/02/2026,Bánh mì pate,Đồ ăn,3,25 000,0,75000,Tiền mặt,Mang về,Hoàn thành,Khách thành viên B
+CF0131,20/01/2026,Cà phê sữa (M),Cà phê,3,35.000đ,10 000,95 000,Tiền mặt,Mang về,Đã hủy,Khách doanh nghiệp X
+CF0132,2026-01-24,Cà phê đen (M),Cà phê,1,29 000,10.000đ,19.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0133,8 thg 2 2026,Cà phê sữa (L),Cà phê,3,42.000đ,0,126.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0134,2026-07-14,Cà phê sữa (L),Cà phê,3,42 000,5k,121 000,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0135,5 thg 8 2026,Cà phê sữa (L),Cà phê,3,42000,5000,121k,Tiền mặt,Mang về,Đã hủy,Khách lẻ
+CF0136,23 thg 2 2026,Cà phê đen (M),Cà phê,1,29 000,0,29 000,Chuyển khoản,Tại quán,Đã hủy,Khách thành viên B
+CF0137,2026-02-03,Bánh mì pate,Đồ ăn,1,25.000đ,0,25k,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0138,8 thg 1 2026,Cà phê đen (M),Cà phê,2,29000,0,58 000,Chuyển khoản,Tại quán,Đã hủy,Khách thành viên A
+CF0139,2026-05-19,Bánh mì pate,Đồ ăn,2,25000,0,50000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0140,2026-01-16,Bánh mì pate,Đồ ăn,3,25 000,0,75000,Ví điện tử,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0141,18/05/2026,Cà phê sữa (M),Cà phê,1,35000,5.000đ,30000,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0142,14/04/2026,Cà phê sữa (M),Cà phê,3,35.000đ,0,105 000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0143,24 thg 2 2026,Trà đào cam sả (M),Trà,1,45.000đ,0,45000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0144,19 thg 8 2026,Bánh mì pate,Đồ ăn,2,25000,0,50 000,Ví điện tử,Mang về,Đã hủy,Khách lẻ
+CF0145,19/04/2026,Trà đào cam sả (M),Trà,4,45000,0,180 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0146,17/07/2026,Cà phê đen (M),Cà phê,2,29k,0,58000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0147,15/02/2026,Cà phê sữa (L),Cà phê,2,42 000,0,84 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0148,27 thg 6 2026,Cà phê sữa (M),Cà phê,1,35000,0,35 000,Chuyển khoản,Mang về,Trả hàng,Khách lẻ
+CF0149,18/04/2026,Cà phê sữa (M),Cà phê,1,35.000đ,0,35 000,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0150,27/07/2026,Trà sữa ô long (L),Trà sữa,3,55 000,0,165.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên A
+CF0151,2026-05-25,Cà phê đen (M),Cà phê,4,29.000đ,0,116 000,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0152,25 thg 7 2026,Cà phê đen (M),Cà phê,4,29000,0,116k,Chuyển khoản,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0153,2026-07-09,Trà sữa ô long (L),Trà sữa,1,55 000,0,55.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0154,5 thg 1 2026,Cà phê sữa (M),Cà phê,4,35k,0,140.000đ,Tiền mặt,App giao hàng,Trả hàng,Khách lẻ
+CF0155,12 thg 7 2026,Trà sữa ô long (L),Trà sữa,2,55k,5.000đ,105k,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0156,21 thg 3 2026,Trà sữa ô long (L),Trà sữa,4,55000,5k,215k,Ví điện tử,App giao hàng,Đã hủy,Khách lẻ
+CF0157,20/03/2026,Trà đào cam sả (M),Trà,2,45.000đ,0,90.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0158,10 thg 1 2026,Cà phê sữa (M),Cà phê,3,35.000đ,0,105000,Tiền mặt,Tại quán,Đã hủy,Khách lẻ
+CF0159,20/02/2026,Trà đào cam sả (M),Trà,1,45.000đ,5k,40k,Tiền mặt,Mang về,Hoàn thành,Khách thành viên A
+CF0160,16/08/2026,Cà phê sữa (L),Cà phê,4,42000,5000,163k,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0161,10/08/2026,Cà phê đen (M),Cà phê,4,29.000đ,10k,106.000đ,Tiền mặt,App giao hàng,Đã hủy,Khách doanh nghiệp X
+CF0162,20 thg 2 2026,Trà đào cam sả (M),Trà,1,45k,0,45 000,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0163,23 thg 5 2026,Cà phê sữa (M),Cà phê,2,35000,10k,60000,Ví điện tử,App giao hàng,Trả hàng,Khách lẻ
+CF0164,1 thg 5 2026,Cà phê đen (M),Cà phê,3,29.000đ,0,87 000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên B
+CF0165,2026-01-25,Trà đào cam sả (M),Trà,4,45000,5.000đ,175 000,Ví điện tử,Tại quán,Trả hàng,Khách thành viên A
+CF0166,21 thg 5 2026,Bánh mì pate,Đồ ăn,1,25 000,0,25.000đ,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0167,2026-07-28,Bánh mì pate,Đồ ăn,4,25k,5.000đ,95k,Tiền mặt,App giao hàng,Trả hàng,Khách lẻ
+CF0168,2026-05-16,Bánh mì pate,Đồ ăn,2,25 000,0,50.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách lẻ
+CF0169,2026-04-14,Cà phê sữa (L),Cà phê,2,42 000,5k,79000,Tiền mặt,App giao hàng,Đã hủy,Khách doanh nghiệp X
+CF0170,16 thg 1 2026,Bánh mì pate,Đồ ăn,1,25k,10 000,15k,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0171,2026-03-22,Cà phê sữa (M),Cà phê,4,35.000đ,10 000,130.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0172,2026-04-09,Trà sữa ô long (L),Trà sữa,3,55.000đ,5000,160000,Tiền mặt,App giao hàng,Đã hủy,Khách thành viên B
+CF0173,27/06/2026,Cà phê sữa (M),Cà phê,2,35k,0,70.000đ,Ví điện tử,Mang về,Đã hủy,Khách lẻ
+CF0174,16/05/2026,Cà phê đen (M),Cà phê,4,29.000đ,0,116000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0175,15/07/2026,Bánh mì pate,Đồ ăn,4,25000,10 000,90000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0176,11/08/2026,Cà phê đen (M),Cà phê,3,29k,0,87k,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên A
+CF0177,2026-04-22,Cà phê sữa (L),Cà phê,4,42k,0,168.000đ,Ví điện tử,Mang về,Đã hủy,Khách lẻ
+CF0178,15 thg 7 2026,Cà phê đen (M),Cà phê,2,29 000,0,58k,Chuyển khoản,Tại quán,Đã hủy,Khách thành viên B
+CF0179,02/06/2026,Trà sữa ô long (L),Trà sữa,4,55k,10000,210k,Tiền mặt,Mang về,Hoàn thành,Khách thành viên A
+CF0180,11/01/2026,Cà phê sữa (L),Cà phê,1,42 000,0,42.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0181,2026-01-01,Cà phê đen (M),Cà phê,1,29 000,0,29k,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0182,26/07/2026,Trà sữa ô long (L),Trà sữa,2,55.000đ,0,110000,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0183,2026-07-08,Bánh mì pate,Đồ ăn,1,25.000đ,0,25.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0184,14 thg 2 2026,Cà phê sữa (L),Cà phê,4,42k,0,168 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0185,2026-07-02,Cà phê sữa (M),Cà phê,3,35 000,0,105 000,Chuyển khoản,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0186,23/06/2026,Cà phê sữa (L),Cà phê,3,42.000đ,0,126000,Chuyển khoản,Mang về,Trả hàng,Khách thành viên A
+CF0187,21/03/2026,Cà phê đen (M),Cà phê,4,29.000đ,5.000đ,111000,Tiền mặt,Mang về,Hoàn thành,Khách thành viên B
+CF0188,5 thg 7 2026,Cà phê sữa (M),Cà phê,3,35000,0,105k,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0189,27/05/2026,Trà đào cam sả (M),Trà,1,45.000đ,0,45000,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0190,26/08/2026,Bánh mì pate,Đồ ăn,2,25000,5 000,45 000,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0191,15 thg 3 2026,Trà đào cam sả (M),Trà,3,45000,0,135.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0192,29 thg 7 2026,Cà phê sữa (L),Cà phê,4,42000,5 000,163k,Tiền mặt,Mang về,Đã hủy,Khách thành viên A
+CF0193,15/04/2026,Bánh mì pate,Đồ ăn,3,25k,10.000đ,65000,Chuyển khoản,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0194,2026-02-13,Cà phê sữa (L),Cà phê,1,42 000,10.000đ,32000,Ví điện tử,Mang về,Đã hủy,Khách thành viên B
+CF0195,23 thg 1 2026,Cà phê sữa (M),Cà phê,1,35000,0,35k,Ví điện tử,App giao hàng,Trả hàng,Khách doanh nghiệp X
+CF0196,08/01/2026,Cà phê sữa (L),Cà phê,2,42000,0,84.000đ,Tiền mặt,Mang về,Trả hàng,Khách lẻ
+CF0197,08/06/2026,Trà sữa ô long (L),Trà sữa,3,55000,0,165.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0198,12 thg 3 2026,Cà phê đen (M),Cà phê,2,29000,0,58 000,Chuyển khoản,Mang về,Trả hàng,Khách thành viên A
+CF0199,23 thg 2 2026,Cà phê sữa (L),Cà phê,2,42.000đ,0,84k,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0200,2026-03-15,Cà phê sữa (M),Cà phê,3,35000,0,105000,Chuyển khoản,Mang về,Trả hàng,Khách thành viên B
+CF0201,04/02/2026,Bánh mì pate,Đồ ăn,3,25.000đ,0,75.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0202,2026-02-13,Cà phê sữa (M),Cà phê,2,35.000đ,5.000đ,65000,Chuyển khoản,App giao hàng,Đã hủy,Khách thành viên B
+CF0203,2 thg 8 2026,Cà phê sữa (M),Cà phê,2,35000,10k,60 000,Tiền mặt,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0204,20/06/2026,Cà phê sữa (M),Cà phê,2,35000,10 000,60.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0205,28/03/2026,Trà đào cam sả (M),Trà,3,45000,5000,130.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0206,2026-03-17,Cà phê đen (M),Cà phê,2,29 000,5 000,53k,Tiền mặt,App giao hàng,Trả hàng,Khách thành viên B
+CF0207,08/08/2026,Cà phê sữa (M),Cà phê,1,35000,0,35 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0208,2026-08-03,Bánh mì pate,Đồ ăn,3,25 000,0,75 000,Tiền mặt,Tại quán,Đã hủy,Khách thành viên B
+CF0209,30 thg 1 2026,Cà phê đen (M),Cà phê,1,29000,0,29k,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0210,2026-03-08,Bánh mì pate,Đồ ăn,1,25k,10 000,15000,Tiền mặt,Mang về,Đã hủy,Khách doanh nghiệp X
+CF0211,2026-01-17,Cà phê sữa (M),Cà phê,1,35 000,0,35 000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên A
+CF0212,2026-03-21,Trà đào cam sả (M),Trà,1,45.000đ,0,45.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0213,2026-07-13,Cà phê sữa (M),Cà phê,1,35.000đ,0,35k,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0214,21/05/2026,Bánh mì pate,Đồ ăn,1,25 000,0,25.000đ,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0215,26 thg 2 2026,Trà đào cam sả (M),Trà,2,45 000,0,90k,Chuyển khoản,App giao hàng,Đã hủy,Khách doanh nghiệp X
+CF0216,17 thg 4 2026,Trà sữa ô long (L),Trà sữa,3,55k,0,165 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0217,30 thg 5 2026,Cà phê đen (M),Cà phê,1,29.000đ,5 000,24.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên A
+CF0218,17 thg 5 2026,Cà phê đen (M),Cà phê,3,29k,5 000,82000,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0219,2026-01-21,Cà phê sữa (L),Cà phê,3,42 000,5.000đ,121000,Chuyển khoản,Tại quán,Trả hàng,Khách thành viên B
+CF0220,16 thg 6 2026,Trà đào cam sả (M),Trà,1,45k,0,45 000,Tiền mặt,Tại quán,Đã hủy,Khách lẻ
+CF0221,26 thg 2 2026,Bánh mì pate,Đồ ăn,1,25.000đ,5000,20k,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0222,18/05/2026,Cà phê sữa (M),Cà phê,3,35 000,0,105k,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0223,2026-08-22,Trà đào cam sả (M),Trà,3,45 000,5 000,130000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0224,2026-07-14,Cà phê sữa (M),Cà phê,1,35k,5000,30.000đ,Chuyển khoản,Mang về,Trả hàng,Khách thành viên B
+CF0225,26/06/2026,Cà phê đen (M),Cà phê,4,29.000đ,5 000,111 000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0226,2026-02-02,Bánh mì pate,Đồ ăn,3,25000,10000,65k,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên A
+CF0227,2026-08-01,Trà đào cam sả (M),Trà,4,45000,10k,170000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên A
+CF0228,02/06/2026,Trà đào cam sả (M),Trà,3,45 000,0,135 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0229,2026-07-15,Cà phê đen (M),Cà phê,2,29000,5 000,53.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0230,18/01/2026,Trà đào cam sả (M),Trà,2,45000,0,90000,Chuyển khoản,App giao hàng,Trả hàng,Khách thành viên B
+CF0231,08/03/2026,Trà sữa ô long (L),Trà sữa,2,55k,5k,105k,Chuyển khoản,Tại quán,Đã hủy,Khách lẻ
+CF0232,24 thg 4 2026,Cà phê sữa (L),Cà phê,2,42k,10 000,74k,Tiền mặt,Mang về,Hoàn thành,Khách thành viên B
+CF0233,2 thg 5 2026,Trà đào cam sả (M),Trà,4,45000,10k,170k,Chuyển khoản,App giao hàng,Trả hàng,Khách thành viên A
+CF0234,29/01/2026,Trà đào cam sả (M),Trà,2,45.000đ,10000,80k,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0235,04/05/2026,Cà phê đen (M),Cà phê,3,29k,0,87 000,Chuyển khoản,Tại quán,Đã hủy,Khách thành viên A
+CF0236,28 thg 5 2026,Cà phê sữa (L),Cà phê,4,42 000,10000,158k,Tiền mặt,Mang về,Hoàn thành,Khách thành viên B
+CF0237,20 thg 3 2026,Trà đào cam sả (M),Trà,2,45.000đ,0,90000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0238,03/05/2026,Cà phê sữa (M),Cà phê,2,35 000,0,70.000đ,Chuyển khoản,Mang về,Đã hủy,Khách thành viên A
+CF0239,30/07/2026,Cà phê sữa (M),Cà phê,4,35k,0,140 000,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên A
+CF0240,2026-08-01,Cà phê sữa (L),Cà phê,2,42k,0,84 000,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0241,2026-06-28,Trà sữa ô long (L),Trà sữa,3,55000,5000,160.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0242,06/08/2026,Bánh mì pate,Đồ ăn,4,25 000,0,100.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0243,12/04/2026,Cà phê đen (M),Cà phê,1,29000,0,29 000,Ví điện tử,App giao hàng,Trả hàng,Khách thành viên B
+CF0244,19/05/2026,Cà phê sữa (L),Cà phê,3,42 000,10.000đ,116000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0245,2026-04-01,Bánh mì pate,Đồ ăn,3,25.000đ,5k,70k,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0246,5 thg 8 2026,Bánh mì pate,Đồ ăn,1,25 000,5000,20.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0247,29/06/2026,Cà phê sữa (L),Cà phê,2,42.000đ,0,84.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0248,2026-04-13,Bánh mì pate,Đồ ăn,3,25.000đ,0,75.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0249,2026-03-02,Trà sữa ô long (L),Trà sữa,3,55000,0,165k,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0250,21/08/2026,Trà sữa ô long (L),Trà sữa,2,55 000,0,110 000,Chuyển khoản,Mang về,Trả hàng,Khách thành viên A
+CF0251,24/05/2026,Cà phê sữa (L),Cà phê,3,42 000,0,126 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0252,08/06/2026,Bánh mì pate,Đồ ăn,2,25000,10k,40.000đ,Tiền mặt,App giao hàng,Trả hàng,Khách doanh nghiệp X
+CF0253,02/07/2026,Trà đào cam sả (M),Trà,1,45.000đ,0,45000,Ví điện tử,Mang về,Đã hủy,Khách lẻ
+CF0254,4 thg 4 2026,Cà phê sữa (L),Cà phê,4,42k,10 000,158k,Chuyển khoản,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0255,24/06/2026,Bánh mì pate,Đồ ăn,2,25.000đ,5 000,45000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0256,25/03/2026,Bánh mì pate,Đồ ăn,2,25k,5k,45k,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0257,18 thg 5 2026,Trà đào cam sả (M),Trà,2,45 000,5 000,85.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0258,07/05/2026,Cà phê đen (M),Cà phê,2,29k,5k,53 000,Ví điện tử,Tại quán,Đã hủy,Khách thành viên A
+CF0259,2026-06-27,Bánh mì pate,Đồ ăn,1,25.000đ,5.000đ,20 000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0260,27 thg 1 2026,Cà phê đen (M),Cà phê,2,29000,0,58 000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0261,2026-06-19,Cà phê sữa (L),Cà phê,4,42 000,0,168.000đ,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0262,13 thg 5 2026,Cà phê sữa (L),Cà phê,2,42k,10k,74.000đ,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0263,23 thg 1 2026,Trà đào cam sả (M),Trà,3,45000,5000,130000,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0264,19 thg 3 2026,Cà phê đen (M),Cà phê,4,29k,10000,106000,Ví điện tử,Tại quán,Hoàn thành,Khách thành viên B
+CF0265,1 thg 7 2026,Trà đào cam sả (M),Trà,1,45000,0,45000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0266,2026-01-12,Cà phê sữa (L),Cà phê,4,42000,10 000,158k,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0267,26 thg 3 2026,Cà phê đen (M),Cà phê,4,29 000,5.000đ,111000,Tiền mặt,Tại quán,Đã hủy,Khách lẻ
+CF0268,21/06/2026,Trà đào cam sả (M),Trà,2,45k,0,90k,Chuyển khoản,Mang về,Trả hàng,Khách thành viên B
+CF0269,01/08/2026,Trà sữa ô long (L),Trà sữa,2,55 000,0,110 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0270,02/01/2026,Bánh mì pate,Đồ ăn,3,25000,10000,65k,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0271,30 thg 4 2026,Trà sữa ô long (L),Trà sữa,3,55.000đ,0,165000,Ví điện tử,Tại quán,Đã hủy,Khách lẻ
+CF0272,13 thg 7 2026,Trà đào cam sả (M),Trà,3,45 000,0,135 000,Tiền mặt,Mang về,Trả hàng,Khách lẻ
+CF0273,05/07/2026,Bánh mì pate,Đồ ăn,4,25000,0,100k,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0274,14/01/2026,Cà phê sữa (M),Cà phê,2,35000,0,70000,Tiền mặt,Mang về,Đã hủy,Khách thành viên B
+CF0275,23/02/2026,Trà đào cam sả (M),Trà,4,45000,5000,175.000đ,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0276,2026-01-19,Trà đào cam sả (M),Trà,3,45 000,10k,125.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0277,27 thg 7 2026,Bánh mì pate,Đồ ăn,4,25.000đ,10.000đ,90 000,Chuyển khoản,Mang về,Đã hủy,Khách doanh nghiệp X
+CF0278,2 thg 4 2026,Bánh mì pate,Đồ ăn,1,25k,0,25000,Chuyển khoản,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0279,27/07/2026,Trà sữa ô long (L),Trà sữa,2,55 000,5.000đ,105000,Ví điện tử,Mang về,Trả hàng,Khách thành viên A
+CF0280,2026-08-16,Cà phê đen (M),Cà phê,3,29000,0,87k,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0281,03/05/2026,Trà đào cam sả (M),Trà,2,45k,10 000,80000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0282,13 thg 1 2026,Trà sữa ô long (L),Trà sữa,4,55 000,5k,215 000,Tiền mặt,App giao hàng,Trả hàng,Khách lẻ
+CF0283,15 thg 7 2026,Trà sữa ô long (L),Trà sữa,4,55.000đ,10 000,210.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0284,30 thg 1 2026,Bánh mì pate,Đồ ăn,4,25 000,0,100 000,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0285,2026-05-27,Bánh mì pate,Đồ ăn,2,25 000,10.000đ,40.000đ,Ví điện tử,App giao hàng,Đã hủy,Khách thành viên A
+CF0286,12/02/2026,Bánh mì pate,Đồ ăn,3,25000,0,75000,Chuyển khoản,Tại quán,Đã hủy,Khách thành viên A
+CF0287,28 thg 7 2026,Cà phê sữa (M),Cà phê,3,35.000đ,0,105k,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0288,14/04/2026,Trà sữa ô long (L),Trà sữa,2,55000,10.000đ,100k,Chuyển khoản,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0289,22/08/2026,Cà phê sữa (M),Cà phê,3,35 000,10000,95000,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0290,4 thg 4 2026,Cà phê sữa (L),Cà phê,1,42000,0,42 000,Tiền mặt,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0291,26/04/2026,Cà phê đen (M),Cà phê,4,29k,10k,106.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0292,21 thg 2 2026,Cà phê sữa (L),Cà phê,1,42 000,10000,32000,Tiền mặt,Tại quán,Đã hủy,Khách thành viên B
+CF0293,2026-01-21,Cà phê sữa (L),Cà phê,2,42000,5.000đ,79k,Chuyển khoản,Tại quán,Trả hàng,Khách doanh nghiệp X
+CF0294,2026-06-26,Cà phê đen (M),Cà phê,3,29k,0,87 000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0295,19/07/2026,Cà phê đen (M),Cà phê,2,29.000đ,0,58k,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0296,16/02/2026,Bánh mì pate,Đồ ăn,1,25 000,5 000,20.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0297,30/06/2026,Cà phê sữa (L),Cà phê,2,42 000,0,84000,Tiền mặt,Mang về,Trả hàng,Khách lẻ
+CF0298,4 thg 4 2026,Trà đào cam sả (M),Trà,4,45k,0,180.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
+CF0299,2026-06-20,Bánh mì pate,Đồ ăn,1,25.000đ,0,25k,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0300,23 thg 2 2026,Cà phê sữa (L),Cà phê,3,42k,10000,116.000đ,Ví điện tử,Tại quán,Trả hàng,Khách lẻ
+CF0301,22/02/2026,Trà sữa ô long (L),Trà sữa,2,55 000,10.000đ,100 000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0302,19 thg 3 2026,Cà phê sữa (L),Cà phê,1,42000,0,42.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên A
+CF0303,2026-01-27,Cà phê sữa (M),Cà phê,2,35000,0,70k,Ví điện tử,App giao hàng,Hoàn thành,Khách doanh nghiệp X
+CF0304,06/06/2026,Bánh mì pate,Đồ ăn,3,25k,0,75k,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0305,2026-07-17,Cà phê sữa (M),Cà phê,1,35 000,5 000,30k,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0306,28/01/2026,Bánh mì pate,Đồ ăn,3,25k,5.000đ,70k,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0307,20 thg 7 2026,Bánh mì pate,Đồ ăn,1,25 000,5k,20 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0308,06/05/2026,Cà phê sữa (M),Cà phê,2,35 000,0,70.000đ,Tiền mặt,App giao hàng,Trả hàng,Khách doanh nghiệp X
+CF0309,13/06/2026,Trà sữa ô long (L),Trà sữa,3,55000,10k,155k,Ví điện tử,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0310,30/07/2026,Cà phê đen (M),Cà phê,4,29 000,10k,106 000,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0311,4 thg 7 2026,Bánh mì pate,Đồ ăn,1,25k,10k,15k,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0312,2026-08-03,Trà sữa ô long (L),Trà sữa,4,55 000,0,220000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0313,15 thg 5 2026,Cà phê đen (M),Cà phê,2,29 000,0,58k,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên B
+CF0314,04/04/2026,Cà phê sữa (L),Cà phê,3,42.000đ,10000,116 000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0315,7 thg 4 2026,Cà phê sữa (L),Cà phê,1,42 000,0,42.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0316,2026-01-12,Trà đào cam sả (M),Trà,1,45.000đ,0,45000,Ví điện tử,Tại quán,Đã hủy,Khách thành viên A
+CF0317,4 thg 6 2026,Cà phê sữa (M),Cà phê,1,35.000đ,0,35.000đ,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0318,19/03/2026,Bánh mì pate,Đồ ăn,3,25 000,10 000,65.000đ,Ví điện tử,Mang về,Trả hàng,Khách doanh nghiệp X
+CF0319,2026-05-26,Bánh mì pate,Đồ ăn,2,25k,0,50k,Tiền mặt,Tại quán,Trả hàng,Khách lẻ
+CF0320,2026-06-26,Bánh mì pate,Đồ ăn,2,25k,5000,45 000,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0321,11/06/2026,Cà phê sữa (L),Cà phê,4,42 000,0,168000,Chuyển khoản,Tại quán,Hoàn thành,Khách lẻ
+CF0322,11 thg 6 2026,Cà phê đen (M),Cà phê,4,29 000,5000,111 000,Ví điện tử,Mang về,Hoàn thành,Khách lẻ
+CF0323,4 thg 3 2026,Cà phê sữa (L),Cà phê,1,42 000,0,42 000,Chuyển khoản,Tại quán,Hoàn thành,Khách thành viên A
+CF0324,24/06/2026,Cà phê sữa (M),Cà phê,1,35 000,0,35 000,Ví điện tử,Tại quán,Trả hàng,Khách lẻ
+CF0325,11/03/2026,Trà sữa ô long (L),Trà sữa,2,55000,0,110000,Ví điện tử,Mang về,Hoàn thành,Khách thành viên A
+CF0326,24 thg 4 2026,Cà phê sữa (L),Cà phê,3,42.000đ,0,126k,Tiền mặt,Mang về,Trả hàng,Khách lẻ
+CF0327,29/03/2026,Trà sữa ô long (L),Trà sữa,4,55 000,0,220k,Ví điện tử,Tại quán,Đã hủy,Khách lẻ
+CF0328,2026-05-01,Cà phê đen (M),Cà phê,1,29 000,0,29000,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0329,10 thg 6 2026,Bánh mì pate,Đồ ăn,1,25 000,0,25000,Chuyển khoản,Tại quán,Trả hàng,Khách thành viên A
+CF0330,31/07/2026,Cà phê sữa (L),Cà phê,4,42k,10.000đ,158k,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0331,06/04/2026,Cà phê sữa (M),Cà phê,4,35 000,0,140.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0332,2026-04-15,Cà phê đen (M),Cà phê,1,29000,5 000,24.000đ,Tiền mặt,Tại quán,Hoàn thành,Khách thành viên B
+CF0333,2026-05-13,Trà đào cam sả (M),Trà,3,45 000,10.000đ,125 000,Tiền mặt,Mang về,Hoàn thành,Khách thành viên B
+CF0334,2026-08-05,Cà phê sữa (L),Cà phê,4,42.000đ,0,168 000,Chuyển khoản,Mang về,Trả hàng,Khách lẻ
+CF0335,31 thg 5 2026,Trà đào cam sả (M),Trà,1,45k,0,45.000đ,Chuyển khoản,Tại quán,Hoàn thành,Khách doanh nghiệp X
+CF0336,27 thg 1 2026,Trà đào cam sả (M),Trà,3,45k,5 000,130000,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0337,2026-05-16,Cà phê đen (M),Cà phê,3,29 000,0,87.000đ,Ví điện tử,App giao hàng,Trả hàng,Khách lẻ
+CF0338,04/06/2026,Cà phê đen (M),Cà phê,2,29k,0,58 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0339,26 thg 1 2026,Bánh mì pate,Đồ ăn,1,25000,5 000,20.000đ,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0340,22/01/2026,Trà đào cam sả (M),Trà,2,45.000đ,0,90 000,Chuyển khoản,App giao hàng,Hoàn thành,Khách thành viên B
+CF0341,01/08/2026,Cà phê sữa (L),Cà phê,3,42k,10 000,116 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0342,17/08/2026,Cà phê đen (M),Cà phê,3,29.000đ,10000,77k,Chuyển khoản,App giao hàng,Hoàn thành,Khách lẻ
+CF0343,16 thg 4 2026,Bánh mì pate,Đồ ăn,2,25 000,0,50k,Ví điện tử,Mang về,Hoàn thành,Khách thành viên B
+CF0344,2026-08-27,Trà đào cam sả (M),Trà,1,45.000đ,0,45000,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên A
+CF0345,2026-07-24,Trà sữa ô long (L),Trà sữa,4,55k,0,220k,Ví điện tử,App giao hàng,Hoàn thành,Khách thành viên B
+CF0346,19 thg 4 2026,Cà phê đen (M),Cà phê,1,29 000,5 000,24.000đ,Ví điện tử,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0347,10/04/2026,Bánh mì pate,Đồ ăn,1,25000,10 000,15k,Ví điện tử,Tại quán,Hoàn thành,Khách lẻ
+CF0348,7 thg 6 2026,Trà đào cam sả (M),Trà,1,45k,0,45k,Tiền mặt,Mang về,Hoàn thành,Khách lẻ
+CF0349,30/04/2026,Cà phê đen (M),Cà phê,1,29.000đ,0,29 000,Tiền mặt,App giao hàng,Đã hủy,Khách lẻ
+CF0350,23 thg 1 2026,Cà phê sữa (M),Cà phê,1,35 000,0,35000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên A
+CF0351,2026-01-05,Trà đào cam sả (M),Trà,1,45.000đ,10k,35 000,Chuyển khoản,Mang về,Hoàn thành,Khách thành viên B
+CF0352,3 thg 4 2026,Cà phê sữa (L),Cà phê,1,42 000,0,42 000,Tiền mặt,Tại quán,Hoàn thành,Khách lẻ
+CF0353,21/01/2026,Bánh mì pate,Đồ ăn,2,25 000,0,50 000,Tiền mặt,Mang về,Trả hàng,Khách thành viên A
+CF0354,12 thg 3 2026,Cà phê đen (M),Cà phê,2,29000,0,58000,Tiền mặt,App giao hàng,Hoàn thành,Khách lẻ
+CF0355,02/06/2026,Bánh mì pate,Đồ ăn,1,25 000,0,25000,Tiền mặt,Tại quán,Đã hủy,Khách thành viên A
+CF0356,8 thg 8 2026,Trà sữa ô long (L),Trà sữa,4,55k,10.000đ,210000,Chuyển khoản,App giao hàng,Đã hủy,Khách thành viên B
+CF0357,2026-05-02,Cà phê sữa (M),Cà phê,4,35 000,10000,130k,Tiền mặt,App giao hàng,Hoàn thành,Khách thành viên B
+CF0358,2026-02-28,Cà phê sữa (M),Cà phê,4,35000,0,140 000,Ví điện tử,App giao hàng,Hoàn thành,Khách lẻ
+CF0359,2026-01-24,Cà phê sữa (M),Cà phê,1,35000,0,35 000,Chuyển khoản,Mang về,Hoàn thành,Khách doanh nghiệp X
+CF0360,20 thg 5 2026,Cà phê đen (M),Cà phê,4,29k,0,116.000đ,Chuyển khoản,Mang về,Hoàn thành,Khách lẻ
