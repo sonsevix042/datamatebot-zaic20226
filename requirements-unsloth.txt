@@ -1,0 +1,11 @@
+# Môi trường Colab CHỈ cài Unsloth (notebook 03). KHÔNG cài chung với vllm.
+# Cài bằng: uv pip install --system -r requirements-unsloth.txt
+# Sau khi chạy, xuất lockfile: uv pip freeze > requirements-unsloth.lock.txt (lưu lên Drive)
+unsloth
+trl
+datasets
+accelerate
+peft
+bitsandbytes
+huggingface_hub
+pyyaml>=6.0

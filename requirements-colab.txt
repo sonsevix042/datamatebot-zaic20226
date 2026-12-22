@@ -1,0 +1,4 @@
+# DEPRECATED (kế hoạch v2): không cài `unsloth` và `vllm` chung một môi trường.
+# Dùng:
+#   - requirements-vllm.txt     -> notebook 01_vllm_eval_colab / 02_rft_generate_colab
+#   - requirements-unsloth.txt  -> notebook 03_qlora_sft_and_export

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datamate-bot"
+version = "0.2.0"
+description = "DataMate Analyst Chatbot: Code-as-Action Vietnamese Business Analytics Agent + Benchmark (Zalo AI Challenge 2026)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "pandas>=2.2,<3.0",
+    "openpyxl>=3.1",
+    "pyarrow>=16.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+app = [
+    "streamlit>=1.38",
+    "plotly>=5.20",
+]
+colab-vllm = [
+    "vllm",
+    "plotly>=5.20",
+]
+colab-unsloth = [
+    "unsloth",
+    "trl",
+    "datasets",
+    "accelerate",
+    "peft",
+    "bitsandbytes",
+    "huggingface_hub",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
